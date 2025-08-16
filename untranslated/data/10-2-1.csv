@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2000,A,0,Based on data from EICV-V. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,646,B50,PT,2025-08-11T00:00:00,2016,14.0
+2005,A,0,Based on data from EICV-V. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,646,B50,PT,2025-08-11T00:00:00,2016,16.0
+2010,A,0,Based on data from EICV-V. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,646,B50,PT,2025-08-11T00:00:00,2016,12.5
+2013,A,0,Based on data from EICV-V. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,646,B50,PT,2025-08-11T00:00:00,2016,12.1
+2016,A,0,Based on data from EICV-V. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,646,B50,PT,2025-08-11T00:00:00,2016,12.4

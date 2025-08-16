@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,National Statistical Office - Labour Force Survey,VC_VOV_GDSD,646,PT,2025-05-07T00:00:00,2023,0.3
+2021,A,0,National Statistical Office - Labour Force Survey,VC_VOV_GDSD,646,PT,2025-05-07T00:00:00,2023,0.1
+2022,A,0,National Statistical Office - Labour Force Survey,VC_VOV_GDSD,646,PT,2025-05-07T00:00:00,2023,0.1
+2023,A,0,National Statistical Office - Labour Force Survey,VC_VOV_GDSD,646,PT,2025-05-07T00:00:00,2023,0.2

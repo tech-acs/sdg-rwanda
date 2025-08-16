@@ -1,0 +1,3 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2013,A,0,Source: Integrated Household Living Conditions Survey (Enquête Intégrale sur les Conditions de Vie des Ménages). Poverty line is absolute. Government estimate.,"Poverty and Inequality Platform, World Bank",SI_POV_NAHC,646,PT,2025-08-11T00:00:00,2016,39.1
+2016,A,0,Source: Integrated Household Living Conditions Survey (Enquête Intégrale sur les Conditions de Vie des Ménages). Poverty line is absolute. Government estimate.,"Poverty and Inequality Platform, World Bank",SI_POV_NAHC,646,PT,2025-08-11T00:00:00,2016,38.2

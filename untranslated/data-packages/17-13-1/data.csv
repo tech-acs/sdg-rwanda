@@ -1,0 +1,384 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-6.51687014325837
+2011,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-6.92834416704242
+2012,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-9.68045775900612
+2013,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-7.48220361390479
+2014,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-11.3438930759343
+2015,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-12.6837777141814
+2016,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-15.3051258052923
+2017,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-9.46048131401367
+2018,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-10.114250948548
+2019,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-11.8932236858243
+2020,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-12.064812216896
+2021,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-10.924027530399
+2022,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-9.36031324294925
+2023,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",BN_CAB_XOKA_GD_ZS,646,PT,2025-03-19T00:00:00,2023,-11.7303701619048
+2010,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,-6676432.05610897
+2011,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,-84555586.1120898
+2012,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,-7953836.1382949
+2013,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,-402735566.114735
+2014,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,56718334.815383
+2015,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,-7851388.93081287
+2016,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,-4923388.60117422
+2017,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,74088383.7197553
+2018,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,14840587.7730779
+2019,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,30414153.1142711
+2020,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,-26495349.7555539
+2021,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,-199958701.111412
+2022,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,60395837.2946127
+2023,A,0,"International Monetary Fund, Balance of Payments Statistics Yearbook and data files.",BN_KLT_PTXL_CD,646,USD,2025-03-19T00:00:00,2023,70776116.7585022
+2000,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,0.391524366669991
+2001,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,0.940709512317624
+2002,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,0.0762969152415173
+2003,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,0.219807223769547
+2004,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,0.324006427230548
+2005,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,0.271318643761601
+2006,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,0.923071050017332
+2007,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,2.02144725253631
+2008,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,1.97476605952382
+2009,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,2.0912940636988
+2010,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,3.52981463633808
+2011,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,1.62859755954292
+2012,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,3.52219396724143
+2013,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,2.98932069386601
+2014,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,3.81112339040553
+2015,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,1.89710182769374
+2016,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,3.21723481355607
+2017,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,2.96153568403504
+2018,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,3.79950132946829
+2019,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,2.54289976673387
+2020,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,1.49998339295376
+2021,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,1.91427189862496
+2022,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,2.29121490634389
+2023,A,0,"International Monetary Fund, International Financial Statistics and Balance of Payments databases, World Bank, International Debt Statistics, and World Bank and OECD GDP estimates.",BX_KLT_DINV_WD_GD_ZS,646,PT,2025-03-19T00:00:00,2023,3.25701484715924
+2000,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,62.8083274081077
+2001,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,66.8192915128563
+2002,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,74.5796747820985
+2003,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,73.7799048364944
+2004,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,71.3065386396469
+2005,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,52.5165794251024
+2006,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,13.1771072556272
+2007,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,15.2769186821418
+2008,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,18.062177264619
+2009,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,19.5357885566749
+2010,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,20.3065120591755
+2011,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,21.393893240066
+2012,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,24.0267782207766
+2013,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,30.1055341186562
+2014,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,36.14666499821
+2015,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,41.1859034784386
+2016,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,51.0672783746078
+2017,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,56.6439315126523
+2018,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,61.1514878933623
+2019,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,65.14107114831
+2020,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,82.4503850382439
+2021,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,85.9311615168561
+2022,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,74.3314394750111
+2023,A,0,"World Bank, International Debt Statistics.",DT_DOD_DECT_GN_ZS,646,PT,2025-03-19T00:00:00,2023,82.3875065974947
+2008,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,14.4959695093475
+2009,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,14.7656072014188
+2010,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,13.7678272315771
+2011,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,15.5847198373897
+2012,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,15.3836964204834
+2013,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,13.6427279589128
+2014,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,13.6710739782195
+2015,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,14.0710956577504
+2016,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,14.5612325025982
+2017,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,13.8421504299584
+2018,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,15.2025858376028
+2019,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,14.519991182403
+2020,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,12.9189304921698
+2021,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,13.7417083432778
+2022,A,0,"International Monetary Fund, Financial Soundness Indicators.",FB_BNK_CAPA_ZS,646,PT,2025-03-19T00:00:00,2022,12.0448895895436
+2010,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,5.69636225310919
+2011,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,3.8301526145504
+2012,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,2.27415214257867
+2013,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,2.97377133353893
+2014,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,3.96938457177701
+2015,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,3.5759868255429
+2016,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,3.59802879268606
+2017,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,4.18174521049569
+2018,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,4.3884746560656
+2019,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,4.30476983170319
+2020,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,5.44666763430317
+2021,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,5.46974695616497
+2022,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,3.93478963668198
+2023,A,0,"International Monetary Fund, International Financial Statistics and data files.",FI_RES_TOTL_MO,646,RO,2025-03-19T00:00:00,2023,3.60109460342869
+2000,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.53625362367268
+2001,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.26685896039639
+2002,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.1804689807225
+2003,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.39261117150158
+2004,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.04091417706943
+2005,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.5717903982161
+2006,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.35094419944112
+2007,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,0.885342291610748
+2008,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.05706325505682
+2009,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,0.805458699042032
+2010,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.18138297901126
+2011,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.66316092827695
+2012,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,2.78171360093185
+2013,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,2.14892861577399
+2014,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.65183577654915
+2015,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.93735796279091
+2016,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.74016331065591
+2017,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.54661569822328
+2018,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.54606659325187
+2019,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.50899629308838
+2020,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.48786223685878
+2021,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.5462869297929
+2022,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,1.97345989367422
+2023,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_IR_ZS,646,RO,2025-03-19T00:00:00,2023,2.05734243509374
+2000,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,15.6266947199757
+2001,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,4.29818981530158
+2002,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,14.8957963789763
+2003,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,17.5369295472278
+2004,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,17.6467335741438
+2005,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,19.0919326205989
+2006,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,26.3331142593499
+2007,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,33.4124217930679
+2008,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,17.1474641014466
+2009,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,3.94593636689796
+2010,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,20.1783464045638
+2011,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,28.9650957455205
+2012,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,13.1923723833464
+2013,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,12.1284804686026
+2014,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,17.1681093274131
+2015,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,20.1654811902704
+2016,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,8.47696815179376
+2017,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,9.18779716351721
+2018,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,18.931607563513
+2019,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,10.2097381232914
+2020,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,21.4279673585105
+2021,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,18.2715266588691
+2022,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,22.9141984849565
+2023,A,0,"International Monetary Fund, International Financial Statistics and data files.",FM_LBL_BMNY_ZG,646,PT,2025-03-19T00:00:00,2023,24.7623627315429
+2000,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,3.89952980284712
+2001,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,3.34285506749409
+2002,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,1.99258542453993
+2003,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,7.44970014007366
+2004,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,12.2507102894391
+2005,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,9.01408918092339
+2006,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,8.88282654777923
+2007,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,9.08072205873158
+2008,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,15.4382138709255
+2009,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,12.9443978401712
+2010,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,-0.246128693436934
+2011,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,3.0801706924026
+2012,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,10.2710182318876
+2013,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,5.92426867984854
+2014,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,2.35449052820358
+2015,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,2.52850284192421
+2016,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,7.17434301982009
+2017,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,8.27953672260832
+2018,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,-0.311210160390699
+2019,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,3.34787655037648
+2020,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,9.85039902274207
+2021,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,-0.391346748300791
+2022,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,17.6892095588153
+2023,A,0,"International Monetary Fund, International Financial Statistics and data files.",FP_CPI_TOTL_ZG,646,PT,2025-03-19T00:00:00,2023,19.789546746467
+2014,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_BAL_CASH_GD_ZS,646,PT,2025-03-19T00:00:00,2020,-1.74475364793838
+2015,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_BAL_CASH_GD_ZS,646,PT,2025-03-19T00:00:00,2020,-2.3066814811667
+2016,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_BAL_CASH_GD_ZS,646,PT,2025-03-19T00:00:00,2020,-2.07227015270333
+2017,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_BAL_CASH_GD_ZS,646,PT,2025-03-19T00:00:00,2020,-3.07936078736204
+2018,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_BAL_CASH_GD_ZS,646,PT,2025-03-19T00:00:00,2020,-2.92056481028532
+2019,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_BAL_CASH_GD_ZS,646,PT,2025-03-19T00:00:00,2020,-4.30353299392432
+2020,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_BAL_CASH_GD_ZS,646,PT,2025-03-19T00:00:00,2020,-7.23328127635045
+2014,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_TAX_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2020,12.947629272471
+2015,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_TAX_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2020,13.2938948827544
+2016,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_TAX_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2020,14.4161495047057
+2017,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_TAX_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2020,13.4513713908946
+2018,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_TAX_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2020,14.2497109124285
+2019,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_TAX_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2020,14.6053573065033
+2020,A,0,"International Monetary Fund, Government Finance Statistics Yearbook and data files, and World Bank and OECD GDP estimates.",GC_TAX_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2020,15.0744687955714
+2000,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,4.41281975499297
+2001,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.27042224723058
+2002,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,14.0123388584334
+2003,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,11.8143342363591
+2004,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.57069946102003
+2005,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.47356521498916
+2006,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.43727768669405
+2007,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,1.2182459230204
+2008,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,2.25289275860854
+2009,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,11.6288713706575
+2010,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,10.3885656907571
+2011,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,3.87920281855216
+2012,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,15.7787351132074
+2013,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-0.171301626236357
+2014,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,20.706228241242
+2015,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,5.07276598438654
+2016,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.22438835675226
+2017,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.30309231751063
+2018,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,5.02238235249604
+2019,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,17.594817605971
+2020,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,1.85715808875686
+2021,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,13.7273413920004
+2022,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,10.5851468014441
+2023,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_GOVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,1.02309079381087
+2000,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,11.8109624231518
+2001,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,4.42379917636563
+2002,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,13.6058497309208
+2003,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-4.43209668230885
+2004,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,6.74139554132498
+2005,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.71104000149458
+2006,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,10.2110668199742
+2007,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,2.59989165307191
+2008,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.88497063652594
+2009,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.86589691262967
+2010,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,5.57025640991597
+2011,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.97931447703577
+2012,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,6.59329297203676
+2013,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,4.17937371915495
+2014,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,6.40695273310519
+2015,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,12.0048809082536
+2016,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,4.21577340853771
+2017,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-0.915542802791009
+2018,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.65344249075866
+2019,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,2.0109007873548
+2020,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,1.27186116485605
+2021,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,5.99173441123067
+2022,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,12.0867768391922
+2023,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_CON_PRVT_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.99876356861951
+2000,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,0.198962802274465
+2001,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,39.8684718342315
+2002,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,5.09659114521286
+2003,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,20.3959657716539
+2004,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,31.7437036151347
+2005,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,11.1619920304134
+2006,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,1.72975272089286
+2007,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,43.9502127797369
+2008,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-11.4178095561978
+2009,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-3.11680871395947
+2010,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.2491685248917
+2011,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,23.691649671646
+2012,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.01165915315116
+2013,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,18.8832642222014
+2014,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.24058033903994
+2015,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,6.25498898589645
+2016,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,12.9316173056149
+2017,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,41.9100869866291
+2018,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,10.873033496416
+2019,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,19.9004230659749
+2020,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-9.59211292015267
+2021,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,2.41499144959489
+2022,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,29.3507975055999
+2023,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_EXP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,25.7899872119922
+2000,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,16.7303680742907
+2001,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,0.109230136740933
+2002,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.72246787659101
+2003,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.89090094179019
+2004,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,11.9015051145565
+2005,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,16.0502906308485
+2006,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,28.5949493317665
+2007,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,26.8662011291977
+2008,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,31.9761547169247
+2009,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,2.75883206996896
+2010,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.09089360977968
+2011,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.26631598357703
+2012,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,22.2522449098113
+2013,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.72022610071011
+2014,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,5.43352532636277
+2015,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,17.872099085449
+2016,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.45754385062538
+2017,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-3.4014058685128
+2018,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,4.3494309360871
+2019,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,31.1903132420574
+2020,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-13.0445677313464
+2021,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,18.9058958996222
+2022,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-7.50564722299244
+2023,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_GDI_TOTL_KD_ZG,646,PT,2025-03-19T00:00:00,2023,5.92588645395587
+2000,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,24.5322253013341
+2001,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-5.21799592271105
+2002,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.38865571003826
+2003,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-12.6096327033904
+2004,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,20.9792508496057
+2005,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,11.812433825766
+2006,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,23.3604243967235
+2007,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,12.4355541575414
+2008,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-2.65304564777647
+2009,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,17.2089258629698
+2010,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,2.29326601026267
+2011,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,17.7482990011543
+2012,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,18.7591403201482
+2013,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.09452775332883
+2014,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,14.5701541889059
+2015,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,23.0150204437112
+2016,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.63155342586516
+2017,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,5.71733079270264
+2018,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.90633942269534
+2019,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,17.9733777056032
+2020,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-3.62590932152287
+2021,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,2.70862993740835
+2022,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,17.8689872800739
+2023,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NE_IMP_GNFS_KD_ZG,646,PT,2025-03-19T00:00:00,2023,14.3694234690852
+2000,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.37089593548548
+2001,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.4845603416011
+2002,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,13.1920736254262
+2003,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,2.20238751139603
+2004,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.44766737034072
+2005,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.3778991673686
+2006,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.22707576798881
+2007,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.63329819125276
+2008,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,11.1612473247323
+2009,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,6.24825750620508
+2010,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.33465645006753
+2011,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,7.95838869847094
+2012,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.64150815836322
+2013,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,4.71984856978263
+2014,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,6.16716615166932
+2015,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.8568555974538
+2016,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,5.97074525431094
+2017,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,3.91817093628465
+2018,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.51646722592409
+2019,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,9.44738518613097
+2020,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,-3.37368746369782
+2021,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,10.8579677614975
+2022,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.15773308481241
+2023,A,0,"World Bank national accounts data, and OECD National Accounts data files.",NY_GDP_MKTP_KD_ZG,646,PT,2025-03-19T00:00:00,2023,8.24128769450616
+2000,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,389.6962
+2001,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,442.9919
+2002,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,475.3652
+2003,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,537.655
+2004,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,577.449
+2005,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,557.8226
+2006,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,551.7103
+2007,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,546.955
+2008,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,546.8487
+2009,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,568.2813
+2010,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,583.1309
+2011,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,600.3065
+2012,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,614.2951
+2013,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,646.636
+2014,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,682.4378
+2015,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,719.8596
+2016,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,787.2515
+2017,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,831.5543
+2018,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,861.0934
+2019,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,899.3505
+2020,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,943.278
+2021,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,988.6248
+2022,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,1030.3083
+2023,A,0,"International Monetary Fund, International Financial Statistics, supplemented by World Bank staff estimates.",PA_NUS_ATLS,646,RO,2025-03-19T00:00:00,2023,1160.098694
+2000,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,12.7124578313837
+2001,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,18.6616427578685
+2002,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,15.9206229803966
+2003,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,15.0591332029349
+2004,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,16.0740850911778
+2005,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,20.3148130253661
+2006,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,22.2303583678221
+2007,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,23.289477002459
+2008,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,27.8386221315217
+2009,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,27.1919334312568
+2010,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,28.2133658132627
+2011,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,36.3548495201964
+2012,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,37.7673422251255
+2013,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,38.4272882743221
+2014,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,38.7548628705163
+2015,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,35.862431945971
+2016,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,34.328999675922
+2017,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,35.1135650098622
+2018,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,37.20725747245
+2019,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,37.6837066920231
+2020,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,38.8229763096987
+2021,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,39.9845314260923
+2022,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,42.6549366951076
+2023,A,0,"World Trade Organization, and World Bank GDP estimates.",TG_VAL_TOTL_GD_ZS,646,PT,2025-03-19T00:00:00,2023,44.8510699581558

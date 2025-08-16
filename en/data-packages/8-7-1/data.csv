@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2017,A,0,Age is 6-17 years,"Integrated Household Living Conditions Survey (EICV) 2016-17, UNICEF and ILO calculations",SL_TLF_CHLDEA,646,None,Y6T17,PT,2025-07-11T00:00:00,2016-17,3.5
+2017,A,0,Age is 6-17 years,"Integrated Household Living Conditions Survey (EICV) 2016-17, UNICEF and ILO calculations",SL_TLF_CHLDEA,646,F,Y6T17,PT,2025-07-11T00:00:00,2016-17,3.2
+2017,A,0,Age is 6-17 years,"Integrated Household Living Conditions Survey (EICV) 2016-17, UNICEF and ILO calculations",SL_TLF_CHLDEA,646,M,Y6T17,PT,2025-07-11T00:00:00,2016-17,3.9
+2014,A,0,Age is 6-17 years,"Integrated Household LCS 2013-14, UNICEF and ILO calculations",SL_TLF_CHLDEC,646,None,Y6T17,PT,2025-07-11T00:00:00,2013-14,19.0
+2014,A,0,Age is 6-17 years,"Integrated Household LCS 2013-14, UNICEF and ILO calculations",SL_TLF_CHLDEC,646,F,Y6T17,PT,2025-07-11T00:00:00,2013-14,21.2
+2014,A,0,Age is 6-17 years,"Integrated Household LCS 2013-14, UNICEF and ILO calculations",SL_TLF_CHLDEC,646,M,Y6T17,PT,2025-07-11T00:00:00,2013-14,16.8

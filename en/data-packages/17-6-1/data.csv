@@ -1,0 +1,83 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2004,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01302
+2005,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01303
+2006,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01832
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02663
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01142
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02201
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.03821
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.08176
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.05077
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02507
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02567
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.18149
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.18224
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.17849
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.06007
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.06954
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.13535
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.23887
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.34995
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.44556
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.05222
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01541
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01542
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01357
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01212
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01175
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01021
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.04234
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01741
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02129
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02554
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0327
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.03496
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.03727
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.08394
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02725
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.03283
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.09624
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.19406
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.30324
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,646,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.39807
+2004,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,1148.0
+2005,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,1180.0
+2006,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,1704.0
+2007,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,2543.0
+2008,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,1120.0
+2009,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,2214.0
+2010,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,3942.0
+2011,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,8645.0
+2012,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,5498.0
+2013,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,2781.0
+2014,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,2917.0
+2015,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,21125.0
+2016,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,21721.0
+2017,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,21780.0
+2018,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,7501.0
+2019,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,8885.0
+2020,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,17685.0
+2021,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,31902.0
+2022,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,47772.0
+2023,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,None,NUMBER,2025-03-24T00:00:00,2023,There were increase of fixed-broadband internet subscriptions in 2023 led by the connection of more households.,62175.0
+2017,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Some customers shifted to the higher speed and that's the reason for this decrease.,6372.0
+2018,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Some customers shifted to the higher speed and that's the reason for this decrease.,1924.0
+2019,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Some customers shifted to the higher speed and that's the reason for this decrease.,1970.0
+2020,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Some customers shifted to the higher speed and that's the reason for this decrease.,1773.0
+2021,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Some customers shifted to the higher speed and that's the reason for this decrease.,1618.0
+2022,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Some customers shifted to the higher speed and that's the reason for this decrease.,1604.0
+2023,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Some customers shifted to the higher speed and that's the reason for this decrease.,1425.0
+2017,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,5166.0
+2018,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,2174.0
+2019,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,2720.0
+2020,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,3337.0
+2021,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,4367.0
+2022,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,4772.0
+2023,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,5201.0
+2017,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,10242.0
+2018,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,3403.0
+2019,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,4195.0
+2020,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,12575.0
+2021,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,25917.0
+2022,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,41396.0
+2023,A,0,Rwanda Utilities Regulatory Authority (RURA),IT_NET_BBNDN,646,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,55549.0
